@@ -1,4 +1,4 @@
-# Welcome to the gopack wiki!
+# Welcome to the gopack docs!
 
 # <img src="https://ph-files.imgix.net/008137d8-a9e0-42d1-bc8a-703377b27fbc.png?auto=compress&codec=mozjpeg&cs=strip&auto=format&w=64&h=64&fit=crop&dpr=1" alt="logo" style="width: 15px; height: 15px;" /> GOPACK
 * [Introduction][intro]
