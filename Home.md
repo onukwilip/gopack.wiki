@@ -1,6 +1,6 @@
 # Welcome to the gopack docs!
 
-# <img src="https://github.com/onukwilip/gopack/raw/main/gopack_logo_new.png" alt="logo" width="15px" height="15px" /> GOPACK
+# <img src="https://github.com/onukwilip/gopack/raw/main/gopack_logo_new.png" alt="logo" width="45px" height="45px" /> GOPACK
 * [Introduction][intro]
 * [Installation][install]
 * [Usage][use]
